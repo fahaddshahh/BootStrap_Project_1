@@ -1,0 +1,313 @@
+/*--------Body-----------*/
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+/*------------Header---------------*/
+.logo {
+  max-height: 60px;
+  width: auto;
+}
+
+.btn-outer .btn {
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-weight: 500;
+}
+
+.btn-outer .whatsapp {
+  border: 2px solid #19d269;
+  color: #19d269;
+}
+
+.btn-outer .whatsapp:hover {
+  background-color: #19d269;
+  color: white;
+}
+
+.btn-outer .call {
+  background-color: #007bff;
+  color: white;
+  border: 2px solid #007bff;
+}
+
+.btn-outer .call:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+/* Navigation styles */
+.navbar-custom {
+  background-color: #f8f9fa;
+  padding: 0.5rem 0;
+  border-top: 1px solid #e9ecef;
+}
+
+.navbar-custom .navbar-nav .nav-link {
+  color: #495057;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom .navbar-nav .nav-link:hover,
+.navbar-custom .navbar-nav .nav-link.active {
+  color: #007bff;
+  background-color: rgba(0, 123, 255, 0.1);
+  border-radius: 5px;
+}
+
+.navbar-toggler {
+  border: none;
+  padding: 0.25rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.dropdown-menu {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item {
+  padding: 0.5rem 1rem;
+}
+
+.dropdown-item:hover {
+  background-color: rgba(0, 123, 255, 0.1);
+  color: #007bff;
+}
+
+/* -------------Banner Section--------------- */
+
+.bannerContent h1 {
+  font-size: 52px;
+  font-weight: 700;
+}
+.bannerContent h1 span {
+  color: #2699fb;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.bannerContent p {
+  font-size: 22px;
+}
+.bannerContent ul {
+  list-style: none;
+}
+.bannerContent ul li {
+  font-size: 22px;
+}
+.bannerContent ul li i {
+  color: #9f27fb;
+}
+.bannerContentBtn {
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 15px rgba(102, 126, 234, 0.3);
+}
+.bannerContentBtn button {
+  width: 50%;
+  padding: 2px 0;
+  border-radius: 5px;
+}
+.bannerContentBtn button:first-child {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+.bannerForm {
+  padding: 40px;
+  border-radius: 10px;
+}
+.bannerForm h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+.bannerForm button {
+  width: 100%;
+  padding: 10px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+/*-------------Counter Section---------------*/
+.counterSection h2 {
+  font-size: 30px;
+  font-weight: 700px;
+  color: #2699fb;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/*-------------Highlights-Section---------------*/
+
+.highlights-section {
+  background-color: #f7faff;
+}
+.highlights-section h2 {
+  color: #0a2134;
+  font-size: 36px;
+  font-weight: 700px;
+}
+.highlights-section p {
+  font-size: 18px;
+}
+.highlights-items img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+.highlights-items {
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.highlights-items:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.highlights-items h4 {
+  font-size: 20px;
+  font-weight: 600px;
+}
+.highlights-items p {
+  font-size: 15px;
+}
+/*------------- Courses Section----------------*/
+.courses-section {
+  padding: 5rem 0;
+  background-color: #f8f9fa;
+}
+
+.courses-section h2 {
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 3rem;
+}
+
+.courses-section h2:after {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 3px;
+  background-color: #007bff;
+  bottom: -10px;
+  left: 25%;
+}
+
+.course-card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  margin-bottom: 2rem;
+  height: 100%;
+}
+
+.course-card:hover {
+  transform: translateY(-10px);
+}
+
+.course-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.course-card .card-body {
+  padding: 1.5rem;
+}
+
+.course-card .card-title {
+  color: #007bff;
+  font-weight: 600;
+}
+
+.course-card .price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #19d269;
+}
+
+.course-card .btn-enroll {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+/*-------------------Footer Section-------------------*/
+.footer-section {
+  background-color: #343a40;
+  color: white;
+  padding: 4rem 0 0;
+}
+
+.footer-section h5 {
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.footer-section h5:after {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 2px;
+  background-color: #007bff;
+  bottom: -8px;
+  left: 0;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-section ul li a {
+  color: #adb5bd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: white;
+}
+
+.footer-section .social-icons a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  margin-right: 10px;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.footer-section .social-icons a:hover {
+  background-color: #007bff;
+}
+
+.footer-bottom {
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+}
